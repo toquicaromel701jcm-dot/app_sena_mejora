@@ -7,3 +7,4 @@ Paso 6: Soporte adaptativo para modo claro y modo oscuro del sistema
 Paso 7: Calculo dinamico del resumen de pedido y total en COP
 Paso 8: Integracion de animaciones y transiciones en appsena-animado
 Paso 9: Pruebas de ejecucion en Metro Bundler y limpieza de cache (-c)
+Paso 10: Documentacion de incidencias (VS Code y --tunnel) y lista de chequeo
