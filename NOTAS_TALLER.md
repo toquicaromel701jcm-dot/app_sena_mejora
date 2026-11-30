@@ -1,3 +1,4 @@
 ﻿Paso 1: Creacion del proyecto base con Expo y verificacion de carpeta app
 Paso 2: Revision de estructura de carpetas (app, assets, package.json)
 Paso 3: Maquetacion inicial con View y Text en index.tsx
+Paso 4: Implementacion de botones de incremento y decremento con useState
