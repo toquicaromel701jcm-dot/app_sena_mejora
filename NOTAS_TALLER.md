@@ -5,3 +5,4 @@ Paso 4: Implementacion de botones de incremento y decremento con useState
 Paso 5: Migracion de contenedores a ThemedView y textos a ThemedText
 Paso 6: Soporte adaptativo para modo claro y modo oscuro del sistema
 Paso 7: Calculo dinamico del resumen de pedido y total en COP
+Paso 8: Integracion de animaciones y transiciones en appsena-animado
