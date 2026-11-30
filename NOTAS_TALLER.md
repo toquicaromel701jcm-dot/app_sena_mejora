@@ -2,3 +2,4 @@
 Paso 2: Revision de estructura de carpetas (app, assets, package.json)
 Paso 3: Maquetacion inicial con View y Text en index.tsx
 Paso 4: Implementacion de botones de incremento y decremento con useState
+Paso 5: Migracion de contenedores a ThemedView y textos a ThemedText
